@@ -1,0 +1,27 @@
+
+COLLEGE STUDENT DETAILS
+
+1. Roll No: 101
+   Name: Arun Kumar
+   Department: Computer Science
+   Email: arun101@example.com
+
+2. Roll No: 102
+   Name: Priya Sharma
+   Department: Information Technology
+   Email: priya102@example.com
+
+3. Roll No: 103
+   Name: Rahul Raj
+   Department: Mathematics
+   Email: rahul103@example.com
+
+4. Roll No: 104
+   Name: Sneha Devi
+   Department: Commerce
+   Email: sneha104@example.com
+
+5. Roll No: 105
+   Name: Karthik M
+   Department: Computer Applications
+   Email: karthik105@example.com
